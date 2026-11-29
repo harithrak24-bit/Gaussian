@@ -54,12 +54,15 @@ for i in range(n):
 Program to find the solution of a matrix using Gaussian Elimination.
 
 ## Output:
-
+```
 <img width="1105" height="758" alt="Screenshot 2026-11-22 191743" src="https://github.com/user-attachments/assets/18d9f8a4-62d7-48ee-8adf-33d21e6484ef" />
-<img width="1107" height="767" alt="Screenshot 2026-11-22 191801" src="https://github.com/user-attachments/assets/8203001b-fb10-4156-9d6b-1f20638786ac" />
-<img width="897" height="332" alt="Screenshot 2026-11-22 191817" src="https://github.com/user-attachments/assets/ceebfb6e-836a-4e86-995c-d01c3d83ca27" />
-<img width="953" height="765" alt="Screenshot 2026-11-22 191840" src="https://github.com/user-attachments/assets/72afcb4e-7c46-46f3-9723-dc9a774a13c3" />
 
+<img width="1107" height="767" alt="Screenshot 2026-11-22 191801" src="https://github.com/user-attachments/assets/8203001b-fb10-4156-9d6b-1f20638786ac" />
+
+<img width="897" height="332" alt="Screenshot 2026-11-22 191817" src="https://github.com/user-attachments/assets/ceebfb6e-836a-4e86-995c-d01c3d83ca27" />
+
+<img width="953" height="765" alt="Screenshot 2026-11-22 191840" src="https://github.com/user-attachments/assets/72afcb4e-7c46-46f3-9723-dc9a774a13c3" />
+```
 ## Result:
 
 Thus the program to find the solution of a matrix using Gaussian Elimination is written and verified using python programming.
