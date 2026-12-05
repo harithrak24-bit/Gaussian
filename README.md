@@ -1,7 +1,7 @@
 # Gaussian Elimination
 
 ## AIM:
-To write a program to find the solution of a matrix using Gaussian Elimination.
+To write a program to find the solution of a matrix using Gaussian EliminatioN.
 
 ## Equipments Required:
 1. Hardware – PCs
